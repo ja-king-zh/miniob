@@ -309,6 +309,11 @@ RC DiskBufferPool::close_file()
   return RC::SUCCESS;
 }
 
+void DiskBufferPool::remove_file()
+{
+  bp_manager_.remove_file(file_name_.c_str());
+}
+
 RC DiskBufferPool::get_this_page(PageNum page_num, Frame **frame)
 {
   RC rc  = RC::SUCCESS;
@@ -831,6 +836,13 @@ RC BufferPoolManager::create_file(const char *file_name)
 
   close(fd);
   LOG_INFO("Successfully create %s.", file_name);
+  return RC::SUCCESS;
+}
+
+RC BufferPoolManager::remove_file(const char *_file_name)
+{
+  close_file(_file_name);
+  ::remove(_file_name);
   return RC::SUCCESS;
 }
 
