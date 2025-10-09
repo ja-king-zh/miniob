@@ -1,0 +1,36 @@
+[2025-09-24 16:56:16.475211 pid:66946 tid:7ffff6f487c0 ctx:0 INFO: init@init.cpp:200] >> Output configuration 
+Begin dump configuration
+[]
+
+Finish dump configuration 
+
+[2025-09-24 16:56:16.477322 pid:66946 tid:7ffff6f487c0 ctx:0 INFO: extend@mem_pool.h:244] >> Extend one pool, this->size:128, item_num_per_pool:128, this->name:BufPool.
+[2025-09-24 16:56:16.477656 pid:66946 tid:7ffff6f487c0 ctx:0 INFO: extend@mem_pool.h:244] >> Extend one pool, this->size:256, item_num_per_pool:128, this->name:BufPool.
+[2025-09-24 16:56:16.477945 pid:66946 tid:7ffff6f487c0 ctx:0 INFO: extend@mem_pool.h:244] >> Extend one pool, this->size:384, item_num_per_pool:128, this->name:BufPool.
+[2025-09-24 16:56:16.478273 pid:66946 tid:7ffff6f487c0 ctx:0 INFO: extend@mem_pool.h:244] >> Extend one pool, this->size:512, item_num_per_pool:128, this->name:BufPool.
+[2025-09-24 16:56:16.478639 pid:66946 tid:7ffff6f487c0 ctx:0 INFO: extend@mem_pool.h:244] >> Extend one pool, this->size:640, item_num_per_pool:128, this->name:BufPool.
+[2025-09-24 16:56:16.478976 pid:66946 tid:7ffff6f487c0 ctx:0 INFO: extend@mem_pool.h:244] >> Extend one pool, this->size:768, item_num_per_pool:128, this->name:BufPool.
+[2025-09-24 16:56:16.479329 pid:66946 tid:7ffff6f487c0 ctx:0 INFO: extend@mem_pool.h:244] >> Extend one pool, this->size:896, item_num_per_pool:128, this->name:BufPool.
+[2025-09-24 16:56:16.479687 pid:66946 tid:7ffff6f487c0 ctx:0 INFO: extend@mem_pool.h:244] >> Extend one pool, this->size:1024, item_num_per_pool:128, this->name:BufPool.
+[2025-09-24 16:56:16.480039 pid:66946 tid:7ffff6f487c0 ctx:0 INFO: extend@mem_pool.h:244] >> Extend one pool, this->size:1152, item_num_per_pool:128, this->name:BufPool.
+[2025-09-24 16:56:16.480404 pid:66946 tid:7ffff6f487c0 ctx:0 INFO: extend@mem_pool.h:244] >> Extend one pool, this->size:1280, item_num_per_pool:128, this->name:BufPool.
+[2025-09-24 16:56:16.480744 pid:66946 tid:7ffff6f487c0 ctx:0 INFO: extend@mem_pool.h:244] >> Extend one pool, this->size:1408, item_num_per_pool:128, this->name:BufPool.
+[2025-09-24 16:56:16.481145 pid:66946 tid:7ffff6f487c0 ctx:0 INFO: extend@mem_pool.h:244] >> Extend one pool, this->size:1536, item_num_per_pool:128, this->name:BufPool.
+[2025-09-24 16:56:16.481551 pid:66946 tid:7ffff6f487c0 ctx:0 INFO: extend@mem_pool.h:244] >> Extend one pool, this->size:1664, item_num_per_pool:128, this->name:BufPool.
+[2025-09-24 16:56:16.481989 pid:66946 tid:7ffff6f487c0 ctx:0 INFO: extend@mem_pool.h:244] >> Extend one pool, this->size:1792, item_num_per_pool:128, this->name:BufPool.
+[2025-09-24 16:56:16.482699 pid:66946 tid:7ffff6f487c0 ctx:0 INFO: extend@mem_pool.h:244] >> Extend one pool, this->size:1920, item_num_per_pool:128, this->name:BufPool.
+[2025-09-24 16:56:16.483155 pid:66946 tid:7ffff6f487c0 ctx:0 INFO: extend@mem_pool.h:244] >> Extend one pool, this->size:2048, item_num_per_pool:128, this->name:BufPool.
+[2025-09-24 16:56:16.483508 pid:66946 tid:7ffff6f487c0 ctx:0 INFO: extend@mem_pool.h:244] >> Extend one pool, this->size:2176, item_num_per_pool:128, this->name:BufPool.
+[2025-09-24 16:56:16.483831 pid:66946 tid:7ffff6f487c0 ctx:0 INFO: extend@mem_pool.h:244] >> Extend one pool, this->size:2304, item_num_per_pool:128, this->name:BufPool.
+[2025-09-24 16:56:16.484192 pid:66946 tid:7ffff6f487c0 ctx:0 INFO: extend@mem_pool.h:244] >> Extend one pool, this->size:2432, item_num_per_pool:128, this->name:BufPool.
+[2025-09-24 16:56:16.484551 pid:66946 tid:7ffff6f487c0 ctx:0 INFO: extend@mem_pool.h:244] >> Extend one pool, this->size:2560, item_num_per_pool:128, this->name:BufPool.
+[2025-09-24 16:56:16.484626 pid:66946 tid:7ffff6f487c0 ctx:0 INFO: init@mem_pool.h:191] >> Extend one pool, this->size:2560, item_num_per_pool:128, this->name:BufPool.
+[2025-09-24 16:56:16.484650 pid:66946 tid:7ffff6f487c0 ctx:0 INFO: BufferPoolManager@disk_buffer_pool.cpp:776] >> buffer pool manager init with memory size 20971520, page num: 2560, pool num: 20
+[2025-09-24 16:56:16.484801 pid:66946 tid:7ffff6f487c0 ctx:0 INFO: load_pages@double_write_buffer.cpp:290] >> double write buffer load pages done. page num=0
+[2025-09-24 16:56:16.484946 pid:66946 tid:7ffff6f487c0 ctx:0 INFO: init_meta@db.cpp:337] >> Db meta file not exist. db=sys, file=miniob/db/sys/sys.db
+[2025-09-24 16:56:16.485324 pid:66946 tid:7ffff6f487c0 ctx:0 INFO: open_all_tables@db.cpp:247] >> All table have been opened. num=0
+[2025-09-24 16:56:16.491343 pid:66946 tid:7ffff6f487c0 ctx:0 INFO: recover@db.cpp:328] >> Successfully recover db. db=sys checkpoint_lsn=0
+[2025-09-24 16:56:16.491559 pid:66946 tid:7ffff6f487c0 ctx:0 INFO: init@default_handler.cpp:69] >> Default handler init with miniob success
+[2025-09-24 16:56:16.491657 pid:66946 tid:7ffff6f487c0 ctx:0 INFO: init@init.cpp:215] >> Successfully init utility
+[2025-09-24 16:56:16.491955 pid:66946 tid:7ffff6f487c0 ctx:0 INFO: start_tcp_server@server.cpp:194] >> Listen on port 6789
+[2025-09-24 16:56:16.492040 pid:66946 tid:7ffff6f487c0 ctx:0 INFO: start_tcp_server@server.cpp:197] >> Observer start success

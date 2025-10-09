@@ -841,8 +841,9 @@ RC BufferPoolManager::create_file(const char *file_name)
 
 RC BufferPoolManager::remove_file(const char *_file_name)
 {
-  close_file(_file_name);
-  ::remove(_file_name);
+  string file_name(_file_name);
+  close_file(file_name.c_str());
+  ::remove(file_name.c_str());
   return RC::SUCCESS;
 }
 
